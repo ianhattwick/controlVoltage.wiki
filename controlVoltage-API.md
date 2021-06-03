@@ -1,4 +1,4 @@
-# The main controlVoltage library api.
+# The main controlVoltage library API.
 
 ### constructor
 controlVoltage();
@@ -7,7 +7,7 @@ controlVoltage(uint8_t bitDepth);
 * `controlVoltage cv = controlVoltage();`
 * optional argument to set bit depth. Default bit depth is 12-bit.
 
-## mandatory functions
+## mandatory methods
 void loop(); 
 * called every time your main loop runs. Checks to see whether it is time to generate a new sample, and then generates the samples
 
