@@ -2,6 +2,7 @@
 
 ### constructor
 controlVoltage();
+
 controlVoltage(uint8_t bitDepth);
 * `controlVoltage cv = controlVoltage();`
 * optional argument to set bit depth. Default bit depth is 12-bit.
