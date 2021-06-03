@@ -71,4 +71,5 @@ void fill(int16_t *arr, uint8_t size, uint8_t offset);
 
 ## copy an array into the sequence
 void setArray(int16_t *arr, uint8_t size);
+
 void setArray(int16_t *arr, uint8_t size, uint8_t offset);
